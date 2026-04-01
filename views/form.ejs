@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/createData">
+        <label for="">name</label>
+        <input type="text" name="name" placeholder="Enter Name">
+        <br>
+        <br>
+        <label for="">surname</label>
+        <input type="text" name="surname" placeholder="Enter Surname">
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+    <table border=1>
+        <tr>
+            <th>No.</th>
+            <th>Name</th>
+            <th>Surname</th>
+        </tr>
+        <%
+        setData.map((item,index)=>{
+        %>
+          <tr>
+            <td><%= index+1%></td>
+            <td><%= item.name%></td>
+            <td><%= item.surname%></td>
+          </tr>
+        <%
+        })
+        %>
+    </table>
+</body>
+</html>
